@@ -27,6 +27,8 @@ banks发文回应“他未收到邀请，将不会出席科隆major”银行业�
 
 ## 如果...
 
+major当铺：zywoo（3个mvp），dupree（5个冠军），donk（if 3 major）
+
 if Niko的机箱被踢爆了。。。
 
 纪念那些英雄联盟职业选手里的好兄弟：doinb和swift，doinb和tian，kanavi和ruler，bdd和aiming，doggo和junjia。
@@ -44,8 +46,6 @@ if【那个战队】没有来偷贴纸……
 检测到您疑似有存在对team if的阴阳行为，自动为您分配志愿: 第一志愿:team falcons 第二志愿:team vitality 第三志愿: Navi 第四志愿:Mouz 调剂志愿: BB
 
 【FIFA】人非圣贤 孰能无过！姆巴佩宣布原谅CN粉丝！
-
-我去乌萨斯皇帝居然去找高卢最终兵器抱团了，这又是哪条if线...
 
 ## 🥺🥺🥺
 
