@@ -7,10 +7,7 @@ Disclaimer:All source code is provided "as-is",there's no warranty.
 
 <<<{"barrage":"银行业","pageNum":1,"pageSize":10,"sort":0}>>>
 
-## 如果...
+## 事先
 
-<<<{"barrage":"if","pageNum":1,"pageSize":10,"sort":0}>>>
-
-## 🥺🥺🥺
-
-<<<{"barrage":"🥺","pageNum":1,"pageSize":10,"sort":0,"filter":["😅"]}>>>
+<<<{"barrage":"事先","pageNum":1,"pageSize":10,"sort":0}>>>
+<<<{"barrage":"事 先","pageNum":1,"pageSize":10,"sort":0}>>>
